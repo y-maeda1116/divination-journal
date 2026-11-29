@@ -3,116 +3,123 @@
   "league": "Covens",
   "class": "Necromancer",
   "ascendancy": "",
-  "level": 69,
+  "level": 84,
   "experience": 0,
-  "fetchedAt": "2026-11-28T02:45:08Z",
-  "lastLogin": "2026-11-28T02:34:34Z",
+  "fetchedAt": "2026-11-29T01:20:07Z",
+  "lastLogin": "2026-11-29T01:15:06Z",
   "items": {
     "weapon": {
-      "name": "Twyzel",
-      "typeLine": "Blasting Wand",
-      "rarity": "Unique",
-      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9XYW5kcy9XYW5kMVVuaXF1ZSIsInciOjEsImgiOjMsInNjYWxlIjoxfV0/086aeb214c/Wand1Unique.png",
-      "itemLevel": 80,
+      "name": "Empyrean Thirst",
+      "typeLine": "Kinetic Wand",
+      "rarity": "Rare",
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9XYW5kcy9XYW5kMyIsInciOjEsImgiOjMsInNjYWxlIjoxfV0/6322bd53f5/Wand3.png",
+      "itemLevel": 87,
       "explicitMods": [
-        "116% increased Physical Damage",
-        "Adds 8 to 15 Physical Damage",
-        "7% increased Attack Speed",
-        "12% increased Critical Strike Chance",
-        "Attacks fire 2 additional Projectiles when in Off Hand",
-        "Attacks have 56% increased Area of Effect when in Main Hand"
+        "91% increased Spell Damage",
+        "23% increased Critical Strike Chance",
+        "+12% to Global Critical Strike Multiplier",
+        "+67 to maximum Mana",
+        "Gain 5 Mana per Enemy Killed",
+        "Attacks with this Weapon Penetrate 13% Chaos Resistance"
       ],
       "implicitMods": [
         "Cannot roll Caster Modifiers"
       ]
     },
     "offhand": {
-      "name": "Sorrow Chant",
-      "typeLine": "Bone Spirit Shield",
-      "rarity": "Rare",
-      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9TaGllbGRzL1NoaWVsZEludDMiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MX1d/f0b78ea97c/ShieldInt3.png",
-      "itemLevel": 49,
+      "name": "Aegis Aurora",
+      "typeLine": "Champion Kite Shield",
+      "rarity": "Unique",
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9TaGllbGRzL1NoaWVsZFN0ckludFVuaXF1ZTd1bmlxdWUiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/ae1ec0f5d1/ShieldStrIntUnique7unique.png",
+      "itemLevel": 85,
       "explicitMods": [
-        "+23 to Intelligence",
-        "60% increased Spell Damage",
-        "16% increased Energy Shield",
-        "Minions have 23% increased maximum Life",
-        "9% increased Stun and Block Recovery",
-        "Minions have +16% to all Elemental Resistances"
-      ],
-      "implicitMods": [
-        "Minions deal 8% increased Damage"
+        "375% increased Armour and Energy Shield",
+        "+10% to all Elemental Resistances",
+        "+5% to maximum Cold Resistance",
+        "+6% Chance to Block",
+        "Recover Energy Shield equal to 2% of Armour when you Block",
+        "12% increased Elemental Damage with Attack Skills"
       ]
     },
     "helmet": {
-      "name": "Goldrim",
-      "typeLine": "Leather Cap",
+      "name": "Crown of the Inward Eye",
+      "typeLine": "Prophet Crown",
       "rarity": "Unique",
-      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL0hlbG1ldERleFVuaXF1ZTIiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MX1d/7f4908ef2f/HelmetDexUnique2.png",
-      "itemLevel": 81,
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL0Nyb3duT2ZUaGVJbndhcmRFeWUiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MX1d/fdb20856e4/CrownOfTheInwardEye.png",
+      "itemLevel": 86,
       "explicitMods": [
-        "+33 to Evasion Rating",
-        "+10% to [PlayerItemRarity|Item Rarity]",
-        "+37% to all Elemental Resistances",
-        "Reflects 4 Physical Damage to Melee Attackers"
+        "333% increased Armour and Energy Shield",
+        "21% increased maximum Life, Mana and Global Energy Shield",
+        "[TransfigurationOfSoul|Transfiguration of Soul]",
+        "[TransfigurationOfBody|Transfiguration of Body]",
+        "[TransfigurationOfMind|Transfiguration of Mind]"
       ]
     },
     "bodyArmour": {
-      "name": "Golem Shroud",
-      "typeLine": "Chain Hauberk",
+      "name": "Morbid Shroud",
+      "typeLine": "Twilight Regalia",
       "rarity": "Rare",
-      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9Cb2R5U3RySW50MkMiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/5a1804c81b/BodyStrInt2C.png",
-      "itemLevel": 74,
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9Cb2R5U3RyRGV4SW50MUMiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwic2VhcmluZyI6dHJ1ZSwidGFuZ2xlZCI6dHJ1ZX1d/0374235011/BodyStrDexInt1C.png",
+      "itemLevel": 84,
       "explicitMods": [
-        "18% reduced Attribute Requirements",
-        "+102 to maximum Life",
-        "+64 to maximum Mana",
-        "+40% to Cold Resistance",
-        "Reflects 28 Physical Damage to Melee Attackers",
-        "+26% to Fire Resistance"
+        "93% increased Energy Shield",
+        "+66 to maximum Mana",
+        "+19% to Fire Resistance",
+        "+39% to Cold Resistance",
+        "+45% to Lightning Resistance",
+        "+65 to maximum Energy Shield"
+      ],
+      "implicitMods": [
+        "5% Chance to Block Spell Damage",
+        "14% increased effect of Offerings"
       ]
     },
     "gloves": {
-      "name": "Doedre's Tenure",
-      "typeLine": "Velvet Gloves",
-      "rarity": "Unique",
-      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvRG9lZHJlc1RlbnVyZSIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/052a57aabd/DoedresTenure.png",
-      "itemLevel": 80,
+      "name": "Dusk Mitts",
+      "typeLine": "Paladin Gloves",
+      "rarity": "Rare",
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvR2xvdmVzU3RySW50MyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/7adc65bac6/GlovesStrInt3.png",
+      "itemLevel": 86,
       "explicitMods": [
-        "+32 to Intelligence",
-        "100% increased Spell Damage",
-        "23% reduced Cast Speed"
+        "+51 to Dexterity",
+        "Adds 13 to 27 Fire Damage to Attacks",
+        "+72 to maximum Mana",
+        "+46% to Fire Resistance",
+        "+46% to Lightning Resistance",
+        "45% increased Armour and Energy Shield"
       ]
     },
     "boots": {
-      "name": "Wanderlust",
-      "typeLine": "Wool Shoes",
-      "rarity": "Unique",
-      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9XYW5kZXJsdXN0IiwidyI6MiwiaCI6Miwic2NhbGUiOjF9XQ/c83c1c3bdc/Wanderlust.png",
+      "name": "Loath Span",
+      "typeLine": "Martyr Boots",
+      "rarity": "Rare",
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9Cb290c1N0ckludDIiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MX1d/742e5a15d7/BootsStrInt2.png",
       "itemLevel": 85,
       "explicitMods": [
-        "+5 to Dexterity",
-        "+11 to maximum Energy Shield",
-        "40% increased Mana Regeneration Rate",
-        "20% increased Movement Speed",
-        "Cannot be Frozen"
+        "+37 to Armour",
+        "+22 to maximum Energy Shield",
+        "+48% to Fire Resistance",
+        "+36% to Cold Resistance",
+        "30% increased Movement Speed",
+        "+19% to Fire and Cold Resistances"
       ]
     },
     "belt": {
-      "name": "Prismweave",
-      "typeLine": "Rustic Sash",
-      "rarity": "Unique",
-      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvUHJpc213ZWF2ZSIsInciOjIsImgiOjEsInNjYWxlIjoxfV0/822582fe24/Prismweave.png",
-      "itemLevel": 85,
+      "name": "Ghoul Locket",
+      "typeLine": "Heavy Belt",
+      "rarity": "Rare",
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvQmVsdDUiLCJ3IjoyLCJoIjoxLCJzY2FsZSI6MX1d/a513a7e6b4/Belt5.png",
+      "itemLevel": 80,
       "explicitMods": [
-        "Adds 15 to 32 Fire Damage to Attacks",
-        "Adds 12 to 28 Cold Damage to Attacks",
-        "Adds 1 to 62 Lightning Damage to Attacks",
-        "+7% to all Elemental Resistances",
-        "30% increased Elemental Damage with Attack Skills during any Flask Effect"
+        "+58 to Dexterity",
+        "+76 to maximum Life",
+        "+65 to maximum Mana",
+        "16% increased Stun and Block Recovery",
+        "15% increased Elemental Damage with Attack Skills",
+        "+19% to Cold and Lightning Resistances"
       ],
       "implicitMods": [
-        "15% increased Global Physical Damage"
+        "+34 to Strength"
       ]
     },
     "ring1": {
@@ -151,61 +158,78 @@
       ]
     },
     "amulet": {
-      "name": "Atziri's Foible",
-      "typeLine": "Paua Amulet",
+      "name": "Whispers of Infinity",
+      "typeLine": "Seaglass Amulet",
       "rarity": "Unique",
-      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9RdWlkIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/00c2b3a588/Quid.png",
-      "itemLevel": 85,
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9XaGlzcGVyc29mSW5maW5pdHkiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/4fc9361433/WhispersofInfinity.png",
+      "itemLevel": 87,
       "explicitMods": [
-        "+100 to maximum Mana",
-        "21% increased maximum Mana",
-        "81% increased Mana Regeneration Rate",
-        "Items and Gems have 25% reduced Attribute Requirements"
+        "10 to 21 Added Attack Chaos Damage per 100 Maximum Mana",
+        "+52 to maximum Energy Shield",
+        "53% reduced maximum Mana",
+        "Skills Cost Energy Shield instead of Mana or Life"
       ],
       "implicitMods": [
-        "23% increased Mana Regeneration Rate"
+        "24% faster start of Energy Shield Recharge"
       ]
     },
     "flasks": [
       {
         "name": "",
-        "typeLine": "Wide Quicksilver Flask of the Deer",
+        "typeLine": "Flagellant's Quartz Flask of the Fox",
         "rarity": "Magic",
-        "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc3ByaW50IiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/aa66be180b/sprint.png",
-        "itemLevel": 4,
+        "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvcGhhc2VmbGFzazAxIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxLCJmaSI6dHJ1ZX1d/2900491949/phaseflask01.png",
+        "itemLevel": 81,
         "explicitMods": [
-          "+17 to Maximum Charges",
-          "49% less Duration",
-          "Immunity to Freeze and Chill during Effect"
+          "Gain 3 Charges when you are Hit by an Enemy",
+          "50% reduced Effect of Chill on you during Effect",
+          "48% reduced Freeze Duration on you during Effect"
+        ]
+      },
+      {
+        "name": "Rumi's Concoction",
+        "typeLine": "Granite Flask",
+        "rarity": "Unique",
+        "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvQmxvY2tGbGFzayIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MSwiZmkiOnRydWV9XQ/4d59967889/BlockFlask.png",
+        "itemLevel": 79,
+        "explicitMods": [
+          "+11% Chance to Block Attack Damage during Effect",
+          "+4% Chance to Block Spell Damage during Effect"
         ]
       },
       {
         "name": "",
-        "typeLine": "Quicksilver Flask",
-        "rarity": "Normal",
-        "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc3ByaW50IiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/aa66be180b/sprint.png",
-        "itemLevel": 4
+        "typeLine": "Flagellant's Jade Flask of the Bear",
+        "rarity": "Magic",
+        "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZXZhc2lvbmZsYXNrMDEiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjEsImZpIjp0cnVlfV0/f31735f3f1/evasionflask01.png",
+        "itemLevel": 85,
+        "explicitMods": [
+          "Gain 3 Charges when you are Hit by an Enemy",
+          "65% reduced Effect of Chill on you during Effect",
+          "61% reduced Freeze Duration on you during Effect"
+        ]
       },
       {
         "name": "",
-        "typeLine": "Divine Life Flask",
-        "rarity": "Normal",
-        "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrMTEiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/54ba3c70ae/lifeflask11.png",
-        "itemLevel": 61
+        "typeLine": "Physician's Diamond Flask of Incision",
+        "rarity": "Magic",
+        "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZGlhbW9uZCIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/98bf48b8dd/diamond.png",
+        "itemLevel": 84,
+        "explicitMods": [
+          "19% chance to gain a Flask Charge when you deal a Critical Strike",
+          "53% increased Critical Strike Chance during Effect"
+        ]
       },
       {
         "name": "",
-        "typeLine": "Divine Life Flask",
-        "rarity": "Normal",
-        "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrMTEiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/54ba3c70ae/lifeflask11.png",
-        "itemLevel": 62
-      },
-      {
-        "name": "",
-        "typeLine": "Superior Hallowed Mana Flask",
-        "rarity": "Normal",
-        "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbWFuYWZsYXNrOSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/8ef0a39c9d/manaflask9.png",
-        "itemLevel": 50
+        "typeLine": "Flagellant's Quicksilver Flask of the Heron",
+        "rarity": "Magic",
+        "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc3ByaW50IiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxLCJmaSI6dHJ1ZX1d/3f8edd74f2/sprint.png",
+        "itemLevel": 84,
+        "explicitMods": [
+          "Gain 3 Charges when you are Hit by an Enemy",
+          "61% reduced Effect of Shock on you during Effect"
+        ]
       }
     ]
   },

@@ -5,8 +5,8 @@
   "ascendancy": "",
   "level": 91,
   "experience": 0,
-  "fetchedAt": "2026-11-29T01:18:04Z",
-  "lastLogin": "2026-11-29T00:41:07Z",
+  "fetchedAt": "2026-11-30T01:57:57Z",
+  "lastLogin": "2026-11-29T15:09:33Z",
   "items": {
     "weapon": {
       "name": "Foulborn United in Dream",
@@ -177,6 +177,41 @@
     "flasks": [
       {
         "name": "",
+        "typeLine": "Flagellant's Quartz Flask of the Fox",
+        "rarity": "Magic",
+        "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvcGhhc2VmbGFzazAxIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxLCJmaSI6dHJ1ZX1d/2900491949/phaseflask01.png",
+        "itemLevel": 81,
+        "explicitMods": [
+          "Gain 3 Charges when you are Hit by an Enemy",
+          "50% reduced Effect of Chill on you during Effect",
+          "48% reduced Freeze Duration on you during Effect"
+        ]
+      },
+      {
+        "name": "Rumi's Concoction",
+        "typeLine": "Granite Flask",
+        "rarity": "Unique",
+        "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvQmxvY2tGbGFzayIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MSwiZmkiOnRydWV9XQ/4d59967889/BlockFlask.png",
+        "itemLevel": 79,
+        "explicitMods": [
+          "+11% Chance to Block Attack Damage during Effect",
+          "+4% Chance to Block Spell Damage during Effect"
+        ]
+      },
+      {
+        "name": "",
+        "typeLine": "Flagellant's Jade Flask of the Bear",
+        "rarity": "Magic",
+        "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZXZhc2lvbmZsYXNrMDEiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjEsImZpIjp0cnVlfV0/f31735f3f1/evasionflask01.png",
+        "itemLevel": 85,
+        "explicitMods": [
+          "Gain 3 Charges when you are Hit by an Enemy",
+          "65% reduced Effect of Chill on you during Effect",
+          "61% reduced Freeze Duration on you during Effect"
+        ]
+      },
+      {
+        "name": "",
         "typeLine": "Seething Divine Life Flask of Sealing",
         "rarity": "Magic",
         "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrMTEiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/54ba3c70ae/lifeflask11.png",
@@ -185,6 +220,17 @@
           "66% reduced Amount Recovered",
           "Instant Recovery",
           "Grants Immunity to Bleeding for 6 seconds if used while Bleeding\nGrants Immunity to Corrupted Blood for 6 seconds if used while affected by Corrupted Blood"
+        ]
+      },
+      {
+        "name": "",
+        "typeLine": "Flagellant's Quicksilver Flask of the Heron",
+        "rarity": "Magic",
+        "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc3ByaW50IiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxLCJmaSI6dHJ1ZX1d/3f8edd74f2/sprint.png",
+        "itemLevel": 84,
+        "explicitMods": [
+          "Gain 3 Charges when you are Hit by an Enemy",
+          "61% reduced Effect of Shock on you during Effect"
         ]
       }
     ]

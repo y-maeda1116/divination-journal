@@ -3,10 +3,10 @@
   "league": "Covens",
   "class": "Necromancer",
   "ascendancy": "",
-  "level": 90,
+  "level": 92,
   "experience": 0,
-  "fetchedAt": "2026-12-01T09:27:31Z",
-  "lastLogin": "2026-11-30T08:50:26Z",
+  "fetchedAt": "2026-12-02T16:11:11Z",
+  "lastLogin": "2026-12-02T14:25:41Z",
   "items": {
     "weapon": {
       "name": "Empyrean Thirst",
@@ -31,14 +31,14 @@
       "typeLine": "Champion Kite Shield",
       "rarity": "Unique",
       "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9TaGllbGRzL1NoaWVsZFN0ckludFVuaXF1ZTd1bmlxdWUiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/ae1ec0f5d1/ShieldStrIntUnique7unique.png",
-      "itemLevel": 85,
+      "itemLevel": 84,
       "explicitMods": [
-        "375% increased Armour and Energy Shield",
+        "379% increased Armour and Energy Shield",
         "+10% to all Elemental Resistances",
         "+5% to maximum Cold Resistance",
         "+6% Chance to Block",
         "Recover Energy Shield equal to 2% of Armour when you Block",
-        "12% increased Elemental Damage with Attack Skills"
+        "10% increased Elemental Damage with Attack Skills"
       ]
     },
     "helmet": {
@@ -56,22 +56,22 @@
       ]
     },
     "bodyArmour": {
-      "name": "Morbid Shroud",
+      "name": "Vortex Sanctuary",
       "typeLine": "Twilight Regalia",
       "rarity": "Rare",
       "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9Cb2R5U3RyRGV4SW50MUMiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwic2VhcmluZyI6dHJ1ZSwidGFuZ2xlZCI6dHJ1ZX1d/0374235011/BodyStrDexInt1C.png",
-      "itemLevel": 84,
+      "itemLevel": 86,
       "explicitMods": [
+        "+89 to maximum Energy Shield",
         "93% increased Energy Shield",
-        "+66 to maximum Mana",
-        "+19% to Fire Resistance",
-        "+39% to Cold Resistance",
-        "+45% to Lightning Resistance",
-        "+65 to maximum Energy Shield"
+        "+41% to Fire Resistance",
+        "+35% to Cold Resistance",
+        "+48% to Lightning Resistance",
+        "7% Chance to Block Attack Damage"
       ],
       "implicitMods": [
-        "5% Chance to Block Spell Damage",
-        "14% increased effect of Offerings"
+        "11% of Physical Damage from Hits taken as Chaos Damage",
+        "20% increased effect of Offerings"
       ]
     },
     "gloves": {
@@ -90,18 +90,23 @@
       ]
     },
     "boots": {
-      "name": "Loath Span",
-      "typeLine": "Martyr Boots",
+      "name": "Vengeance Tread",
+      "typeLine": "Two-Toned Boots",
       "rarity": "Rare",
-      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9Cb290c1N0ckludDIiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MX1d/742e5a15d7/BootsStrInt2.png",
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9Ud29Ub25lZEJvb3RzM0IiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MX1d/e3271c5de1/TwoTonedBoots3B.png",
       "itemLevel": 85,
       "explicitMods": [
-        "+37 to Armour",
-        "+22 to maximum Energy Shield",
-        "+48% to Fire Resistance",
-        "+36% to Cold Resistance",
-        "30% increased Movement Speed",
-        "+19% to Fire and Cold Resistances"
+        "+43 to Intelligence",
+        "80% increased Armour and Energy Shield",
+        "+14 to maximum Energy Shield",
+        "+27 to maximum Life",
+        "+46% to Fire Resistance",
+        "+44% to Cold Resistance",
+        "19% increased Movement Speed",
+        "8% chance to gain [Onslaught] for 4 seconds on Kill"
+      ],
+      "implicitMods": [
+        "+20% to Fire and Lightning Resistances"
       ]
     },
     "belt": {

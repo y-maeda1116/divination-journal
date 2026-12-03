@@ -3,24 +3,25 @@
   "league": "Covens",
   "class": "Necromancer",
   "ascendancy": "",
-  "level": 92,
+  "level": 94,
   "experience": 0,
-  "fetchedAt": "2026-12-02T16:11:11Z",
-  "lastLogin": "2026-12-02T14:25:41Z",
+  "fetchedAt": "2026-12-03T20:37:11Z",
+  "lastLogin": "2026-12-03T06:55:32Z",
   "items": {
     "weapon": {
-      "name": "Empyrean Thirst",
+      "name": "Doom Barb",
       "typeLine": "Kinetic Wand",
       "rarity": "Rare",
       "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9XYW5kcy9XYW5kMyIsInciOjEsImgiOjMsInNjYWxlIjoxfV0/6322bd53f5/Wand3.png",
-      "itemLevel": 87,
+      "itemLevel": 85,
       "explicitMods": [
-        "91% increased Spell Damage",
-        "23% increased Critical Strike Chance",
-        "+12% to Global Critical Strike Multiplier",
-        "+67 to maximum Mana",
-        "Gain 5 Mana per Enemy Killed",
-        "Attacks with this Weapon Penetrate 13% Chaos Resistance"
+        "16% increased Attack Speed",
+        "+34% to Global Critical Strike Multiplier",
+        "+133 to maximum Mana",
+        "Can have up to 3 Crafted Modifiers",
+        "46% increased Spell Damage",
+        "Attacks with this Weapon Penetrate 11% Chaos Resistance",
+        "Gain 4% of Non-Chaos Damage as extra Chaos Damage"
       ],
       "implicitMods": [
         "Cannot roll Caster Modifiers"
@@ -78,15 +79,19 @@
       "name": "Dusk Mitts",
       "typeLine": "Paladin Gloves",
       "rarity": "Rare",
-      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvR2xvdmVzU3RySW50MyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/7adc65bac6/GlovesStrInt3.png",
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvR2xvdmVzU3RySW50MyIsInciOjIsImgiOjIsInNjYWxlIjoxLCJzZWFyaW5nIjp0cnVlLCJ0YW5nbGVkIjp0cnVlfV0/edfb44699c/GlovesStrInt3.png",
       "itemLevel": 86,
       "explicitMods": [
         "+51 to Dexterity",
         "Adds 13 to 27 Fire Damage to Attacks",
         "+72 to maximum Mana",
-        "+46% to Fire Resistance",
+        "+48% to Cold Resistance",
         "+46% to Lightning Resistance",
         "45% increased Armour and Energy Shield"
+      ],
+      "implicitMods": [
+        "0.2% of Chaos Damage Leeched as Life",
+        "Gain 1 Rage on Attack Hit"
       ]
     },
     "boots": {
@@ -110,21 +115,20 @@
       ]
     },
     "belt": {
-      "name": "Ghoul Locket",
-      "typeLine": "Heavy Belt",
-      "rarity": "Rare",
-      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvQmVsdDUiLCJ3IjoyLCJoIjoxLCJzY2FsZSI6MX1d/a513a7e6b4/Belt5.png",
-      "itemLevel": 80,
+      "name": "Headhunter",
+      "typeLine": "Leather Belt",
+      "rarity": "Unique",
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvSGVhZGh1bnRlciIsInciOjIsImgiOjEsInNjYWxlIjoxfV0/e9542ec6ee/Headhunter.png",
+      "itemLevel": 85,
       "explicitMods": [
-        "+58 to Dexterity",
-        "+76 to maximum Life",
-        "+65 to maximum Mana",
-        "16% increased Stun and Block Recovery",
-        "15% increased Elemental Damage with Attack Skills",
-        "+19% to Cold and Lightning Resistances"
+        "+54 to Strength",
+        "+66 to Dexterity",
+        "+60 to maximum Life",
+        "30% increased Damage with Hits against Rare monsters",
+        "When you Kill a Rare monster, you gain its Modifiers for 60 seconds"
       ],
       "implicitMods": [
-        "+34 to Strength"
+        "+39 to maximum Life"
       ]
     },
     "ring1": {
@@ -169,13 +173,13 @@
       "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9XaGlzcGVyc29mSW5maW5pdHkiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/4fc9361433/WhispersofInfinity.png",
       "itemLevel": 87,
       "explicitMods": [
-        "8 to 20 Added Attack Chaos Damage per 100 Maximum Mana",
-        "+93 to maximum Energy Shield",
+        "6 to 24 Added Attack Chaos Damage per 100 Maximum Mana",
+        "+92 to maximum Energy Shield",
         "43% reduced maximum Mana",
         "Skills Cost Energy Shield instead of Mana or Life"
       ],
       "implicitMods": [
-        "22% faster start of Energy Shield Recharge"
+        "29% faster start of Energy Shield Recharge"
       ]
     },
     "flasks": [

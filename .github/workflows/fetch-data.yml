@@ -20,6 +20,8 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      # GITHUB_TOKEN の push は他ワークフローを起動しないため、deploy.yml を明示的に起動する
+      actions: write
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
@@ -58,11 +60,21 @@ jobs:
           git reset "$(git rev-parse origin/main)"
 
       - name: Commit updated data
+        id: auto_commit
         if: success()
         uses: stefanzweifel/git-auto-commit-action@d0b01107b5db882071f96de5dd4b54961ea93f4c # v7
         with:
           commit_message: "chore: update PoE data"
           file_pattern: "content/**/*.json"
+
+      # GITHUB_TOKEN による push は push トリガのワークフローを起動しない
+      # (workflow_dispatch は例外)。コンテンツはビルド時に静的取り込みされるため、
+      # データに変更があったときだけ Pages の再デプロイを明示的に起動する。
+      - name: Trigger Pages deploy
+        if: steps.auto_commit.outputs.changes_detected == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy.yml --repo "$GITHUB_REPOSITORY" --ref main
 
       - name: Notify on failure
         if: failure()

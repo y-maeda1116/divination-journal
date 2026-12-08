@@ -5,8 +5,8 @@
   "ascendancy": "",
   "level": 97,
   "experience": 0,
-  "fetchedAt": "2026-12-07T01:56:38Z",
-  "lastLogin": "2026-12-07T01:22:11Z",
+  "fetchedAt": "2026-12-08T06:49:29Z",
+  "lastLogin": "2026-12-07T21:59:38Z",
   "items": {
     "weapon": {
       "name": "Doom Barb",
@@ -90,7 +90,7 @@
         "45% increased Armour and Energy Shield"
       ],
       "implicitMods": [
-        "0.2% of Chaos Damage Leeched as Life",
+        "0.4% of Chaos Damage Leeched as Life",
         "Gain 1 Rage on Attack Hit"
       ]
     },

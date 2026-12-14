@@ -43,3 +43,5 @@ scripts/fetch-poe-data/fetch-poe-data
 
 # Local tool configs (serena MCP)
 .serena/
+test-results/
+playwright-report/

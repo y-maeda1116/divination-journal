@@ -18,7 +18,7 @@ export default function Header({ activeTab, onTabChange }: HeaderProps) {
     <header className="border-b border-border bg-bg-card">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3">
         <h1 className="text-xl font-bold tracking-wide text-text-bright">
-          <span className="text-accent">PoE</span> Diary
+          <span className="text-accent-text">PoE</span> Diary
         </h1>
         <nav className="flex gap-1">
           {TABS.map((tab) => (

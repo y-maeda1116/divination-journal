@@ -6,13 +6,14 @@
   --color-bg-card-hover: #1a1a25;
   --color-accent: #af6025;
   --color-accent-hover: #c77030;
+  --color-accent-text: #cf7a35;
   --color-accent-green: #4a7c59;
   --color-text-primary: #d4c5a9;
-  --color-text-muted: #6b6b7b;
+  --color-text-muted: #8a8a9b;
   --color-text-bright: #f0e6d0;
   --color-border: #2a2a35;
   --color-rarity-rare: #7777ff;
-  --color-rarity-unique: #af6025;
+  --color-rarity-unique: #cf7a35;
   --color-rarity-currency: #aa9e82;
   --color-rarity-magic: #8888ff;
   --color-rarity-normal: #c8c8c8;
@@ -35,7 +36,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 a {
-  color: var(--color-accent);
+  color: var(--color-accent-text);
   text-decoration: none;
 }
 

@@ -39,7 +39,7 @@ export default function DiaryList({ selectedLeague, onSelect }: DiaryListProps) 
                 >
                   <div className="flex items-center gap-2 text-xs text-text-muted">
                     <span>{entry.date}</span>
-                    <span className="text-accent">{entry.league}</span>
+                    <span className="text-accent-text">{entry.league}</span>
                     {entry.tags.map((tag) => (
                       <span
                         key={tag}

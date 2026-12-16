@@ -53,7 +53,7 @@ export default function StatsPage({ selectedLeague }: StatsPageProps) {
                 <XAxis
                   type="number"
                   allowDecimals={false}
-                  tick={{ fill: '#6b6b7b', fontSize: 12 }}
+                  tick={{ fill: '#8a8a9b', fontSize: 12 }}
                   tickLine={false}
                   axisLine={{ stroke: '#2a2a35' }}
                 />
@@ -61,7 +61,7 @@ export default function StatsPage({ selectedLeague }: StatsPageProps) {
                   type="category"
                   dataKey="baseClass"
                   width={88}
-                  tick={{ fill: '#6b6b7b', fontSize: 12 }}
+                  tick={{ fill: '#8a8a9b', fontSize: 12 }}
                   tickLine={false}
                   axisLine={false}
                 />
@@ -92,13 +92,13 @@ export default function StatsPage({ selectedLeague }: StatsPageProps) {
               <CartesianGrid stroke="#2a2a35" vertical={false} />
               <XAxis
                 dataKey="range"
-                tick={{ fill: '#6b6b7b', fontSize: 11 }}
+                tick={{ fill: '#8a8a9b', fontSize: 11 }}
                 tickLine={false}
                 axisLine={{ stroke: '#2a2a35' }}
               />
               <YAxis
                 allowDecimals={false}
-                tick={{ fill: '#6b6b7b', fontSize: 12 }}
+                tick={{ fill: '#8a8a9b', fontSize: 12 }}
                 tickLine={false}
                 axisLine={false}
                 width={48}

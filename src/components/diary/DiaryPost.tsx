@@ -14,7 +14,7 @@ export default function DiaryPost({ date, onBack }: DiaryPostProps) {
     return (
       <div>
         <p className="text-text-muted">Entry not found.</p>
-        <button onClick={onBack} className="mt-2 text-sm text-accent hover:text-accent-hover">
+        <button onClick={onBack} className="mt-2 text-sm text-accent-text hover:text-accent-hover">
           Back to diary
         </button>
       </div>
@@ -25,7 +25,7 @@ export default function DiaryPost({ date, onBack }: DiaryPostProps) {
     <div>
       <button
         onClick={onBack}
-        className="mb-4 text-sm text-accent hover:text-accent-hover"
+        className="mb-4 text-sm text-accent-text hover:text-accent-hover"
       >
         &larr; Back to diary
       </button>
@@ -33,7 +33,7 @@ export default function DiaryPost({ date, onBack }: DiaryPostProps) {
       <article className="rounded-lg border border-border bg-bg-card p-6">
         <div className="mb-4 flex items-center gap-2 text-sm text-text-muted">
           <span>{entry.date}</span>
-          <span className="text-accent">{entry.league}</span>
+          <span className="text-accent-text">{entry.league}</span>
           <span className="text-text-muted">{entry.character}</span>
           {entry.tags.map((tag) => (
             <span

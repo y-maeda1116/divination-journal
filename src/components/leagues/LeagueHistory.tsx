@@ -87,7 +87,7 @@ function LeagueCard({ league, characters }: LeagueCardProps) {
           )}
         </div>
         <div className="text-right">
-          <div className="text-2xl font-bold text-accent">{leagueChars.length}</div>
+          <div className="text-2xl font-bold text-accent-text">{leagueChars.length}</div>
           <div className="text-xs text-text-muted">Characters</div>
         </div>
       </div>
@@ -96,7 +96,7 @@ function LeagueCard({ league, characters }: LeagueCardProps) {
         <div className="mt-4">
           <div className="mb-2 flex items-center justify-between text-sm">
             <span className="text-text-muted">Goals</span>
-            <span className="font-semibold text-accent">
+            <span className="font-semibold text-accent-text">
               {achieved}/{total}
             </span>
           </div>
@@ -139,7 +139,7 @@ function LeagueCard({ league, characters }: LeagueCardProps) {
                 className="rounded bg-bg-primary px-3 py-1 text-sm text-text-primary"
               >
                 {char.name}{' '}
-                <span className="text-accent">Lv.{char.level}</span>{' '}
+                <span className="text-accent-text">Lv.{char.level}</span>{' '}
                 <span className="text-text-muted">({char.ascendancy || char.class})</span>
               </span>
             ))}

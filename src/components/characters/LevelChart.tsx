@@ -65,13 +65,13 @@ export default function LevelChart({ name }: LevelChartProps) {
           <XAxis
             dataKey="date"
             tickFormatter={(date: string) => date.slice(5)}
-            tick={{ fill: '#6b6b7b', fontSize: 12 }}
+            tick={{ fill: '#8a8a9b', fontSize: 12 }}
             tickLine={false}
             axisLine={{ stroke: '#2a2a35' }}
           />
           <YAxis
             domain={['dataMin - 2', 'dataMax + 2']}
-            tick={{ fill: '#6b6b7b', fontSize: 12 }}
+            tick={{ fill: '#8a8a9b', fontSize: 12 }}
             tickLine={false}
             axisLine={false}
             width={48}

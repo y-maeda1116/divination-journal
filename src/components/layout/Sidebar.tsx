@@ -23,7 +23,7 @@ export default function Sidebar({ selectedLeague, onLeagueChange }: SidebarProps
             onClick={() => onLeagueChange('all')}
             className={`w-full rounded px-3 py-2 text-left text-sm transition-colors ${
               selectedLeague === 'all'
-                ? 'bg-accent/20 text-accent'
+                ? 'bg-accent/20 text-accent-text'
                 : 'text-text-primary hover:bg-bg-card-hover'
             }`}
           >
@@ -70,7 +70,7 @@ function LeagueGroup({ label, leagues, selectedLeague, onLeagueChange }: LeagueG
             onClick={() => onLeagueChange(league.id)}
             className={`flex w-full items-center justify-between rounded px-3 py-2 text-left text-sm transition-colors ${
               selectedLeague === league.id
-                ? 'bg-accent/20 text-accent'
+                ? 'bg-accent/20 text-accent-text'
                 : 'text-text-primary hover:bg-bg-card-hover'
             }`}
           >

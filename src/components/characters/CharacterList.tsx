@@ -100,7 +100,7 @@ function ViewModeButton({ label, active, onClick }: ViewModeButtonProps) {
       onClick={onClick}
       className={`rounded px-3 py-1 text-xs transition-colors ${
         active
-          ? 'bg-accent/20 text-accent'
+          ? 'bg-accent/20 text-accent-text'
           : 'text-text-muted hover:bg-bg-card-hover hover:text-text-primary'
       }`}
     >
@@ -163,7 +163,7 @@ function CharacterCard({ character, onSelect }: CharacterCardProps) {
     >
       <div className="flex items-center justify-between">
         <h3 className="text-base font-semibold text-text-bright">{character.name}</h3>
-        <span className="rounded bg-accent/20 px-2 py-0.5 text-xs text-accent">
+        <span className="rounded bg-accent/20 px-2 py-0.5 text-xs text-accent-text">
           Lv.{character.level}
         </span>
       </div>

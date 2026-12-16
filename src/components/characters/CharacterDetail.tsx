@@ -24,7 +24,7 @@ export default function CharacterDetail({ name, onBack }: CharacterDetailProps) 
     return (
       <div>
         <p className="text-text-muted">Character &quot;{name}&quot; not found.</p>
-        <button onClick={onBack} className="mt-2 text-sm text-accent hover:text-accent-hover">
+        <button onClick={onBack} className="mt-2 text-sm text-accent-text hover:text-accent-hover">
           Back to list
         </button>
       </div>
@@ -35,7 +35,7 @@ export default function CharacterDetail({ name, onBack }: CharacterDetailProps) 
     <div>
       <button
         onClick={onBack}
-        className="mb-4 text-sm text-accent hover:text-accent-hover"
+        className="mb-4 text-sm text-accent-text hover:text-accent-hover"
       >
         &larr; Back to characters
       </button>
@@ -49,7 +49,7 @@ export default function CharacterDetail({ name, onBack }: CharacterDetailProps) 
             </p>
           </div>
           <div className="text-right">
-            <div className="text-3xl font-bold text-accent">Lv.{character.level}</div>
+            <div className="text-3xl font-bold text-accent-text">Lv.{character.level}</div>
             <div className="text-xs text-text-muted">
               {(character.experience / 1_000_000).toFixed(1)}M XP
             </div>

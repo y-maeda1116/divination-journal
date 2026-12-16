@@ -31,7 +31,7 @@ export default function Dashboard({ selectedLeague, onTabChange }: DashboardProp
             >
               <div className="flex items-center justify-between">
                 <h3 className="text-base font-semibold text-text-bright">{char.name}</h3>
-                <span className="rounded bg-accent/20 px-2 py-0.5 text-xs text-accent">
+                <span className="rounded bg-accent/20 px-2 py-0.5 text-xs text-accent-text">
                   Lv.{char.level}
                 </span>
               </div>
@@ -98,7 +98,7 @@ export default function Dashboard({ selectedLeague, onTabChange }: DashboardProp
           <h2 className="text-lg font-semibold text-text-bright">Recent Diary</h2>
           <button
             onClick={() => onTabChange('diary')}
-            className="text-sm text-accent hover:text-accent-hover"
+            className="text-sm text-accent-text hover:text-accent-hover"
           >
             View all
           </button>
@@ -111,7 +111,7 @@ export default function Dashboard({ selectedLeague, onTabChange }: DashboardProp
             >
               <div className="flex items-center gap-2 text-xs text-text-muted">
                 <span>{entry.date}</span>
-                <span className="text-accent">{entry.league}</span>
+                <span className="text-accent-text">{entry.league}</span>
               </div>
               <h3 className="mt-1 font-semibold text-text-bright">{entry.title}</h3>
               <p className="mt-1 line-clamp-2 text-sm text-text-muted">

@@ -57,11 +57,19 @@ test("ヘッダーのタブで各画面に行け、URL の hash が変わる。�
 test("キャラクター一覧は全員が出て、レベル順の並びを切り替えられる", async ({ page }) => {
   await open(page, "#/characters");
   await expect(charCards(page)).toHaveCount(characters.length);
+  // レベルも経験値も同じキャラがいると先頭は一意に決まらないので、同率の誰かが出ていればよい
   const byLevel = [...characters].sort((a, b) => a.level - b.level || a.experience - b.experience);
-  await expect(charCards(page).first().locator("h3")).toHaveText(byLevel[0]!.name);
+  const tiedWith = (c: Char) =>
+    new RegExp(
+      `^(${characters
+        .filter((x) => x.level === c.level && x.experience === c.experience)
+        .map((x) => x.name)
+        .join("|")})$`,
+    );
+  await expect(charCards(page).first().locator("h3")).toHaveText(tiedWith(byLevel[0]!));
   await page.getByRole("button", { name: "Lv ↑" }).click();
   await expect(page.getByRole("button", { name: "Lv ↓" })).toBeVisible();
-  await expect(charCards(page).first().locator("h3")).toHaveText(byLevel.at(-1)!.name);
+  await expect(charCards(page).first().locator("h3")).toHaveText(tiedWith(byLevel.at(-1)!));
 });
 
 test("サイドバーでリーグを選ぶと、そのリーグのキャラだけが出て URL に残る", async ({ page }) => {

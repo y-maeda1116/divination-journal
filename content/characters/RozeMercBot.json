@@ -3,10 +3,10 @@
   "league": "POEJP League Covens (PL88660)",
   "class": "Luminary",
   "ascendancy": "",
-  "level": 41,
+  "level": 68,
   "experience": 0,
-  "fetchedAt": "2026-12-26T23:41:18Z",
-  "lastLogin": "2026-12-26T12:12:30Z",
+  "fetchedAt": "2026-12-27T23:55:54Z",
+  "lastLogin": "2026-12-27T12:20:10Z",
   "items": {
     "weapon": {
       "name": "Kraken Star",
@@ -26,139 +26,147 @@
       ]
     },
     "offhand": {
-      "name": "Spirit Sanctuary",
-      "typeLine": "Cedar Tower Shield",
-      "rarity": "Rare",
-      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9TaGllbGRzL1NoaWVsZFN0cjQiLCJ3IjoyLCJoIjo0LCJzY2FsZSI6MX1d/d95a5bfcf0/ShieldStr4.png",
-      "itemLevel": 18,
+      "name": "Rise of the Phoenix",
+      "typeLine": "Mosaic Kite Shield",
+      "rarity": "Unique",
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9TaGllbGRzL1Jpc2VvZnRoZXBob2VuaXgiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/965404630a/Riseofthephoenix.png",
+      "itemLevel": 85,
       "explicitMods": [
-        "45% increased Chance to Block",
-        "+1 to Level of Socketed Melee Gems",
-        "+50 to maximum Life",
-        "+8% to Fire Resistance",
-        "15% increased Stun and Block Recovery"
+        "248% increased Armour and Energy Shield",
+        "Regenerate 111.7 Life per second",
+        "+5% to maximum Fire Resistance",
+        "+23% to Fire Resistance",
+        "+25% to Fire Resistance while on Low Life",
+        "10% increased Movement Speed when on Low Life",
+        "100% chance to Avoid being Ignited while on Low Life"
       ],
       "implicitMods": [
-        "+28 to maximum Life"
+        "+8% to all Elemental Resistances"
       ]
     },
     "helmet": {
-      "name": "Goldrim",
-      "typeLine": "Leather Cap",
-      "rarity": "Unique",
-      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL0hlbG1ldERleFVuaXF1ZTIiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MX1d/7f4908ef2f/HelmetDexUnique2.png",
-      "itemLevel": 7,
+      "name": "Foe Visage",
+      "typeLine": "Samnite Helmet",
+      "rarity": "Rare",
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL0hlbG1ldFN0cjgiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MX1d/8bd91531d0/HelmetStr8.png",
+      "itemLevel": 78,
       "explicitMods": [
-        "+46 to Evasion Rating",
-        "+10% to [PlayerItemRarity|Item Rarity]",
-        "+34% to all Elemental Resistances",
-        "Reflects 4 Physical Damage to Melee Attackers"
+        "+29 to Intelligence",
+        "+120 to maximum Life",
+        "+23% to [PlayerItemRarity|Item Rarity]",
+        "+44% to Fire Resistance",
+        "+16% to Lightning Resistance"
       ]
     },
     "bodyArmour": {
-      "name": "Doom Pelt",
-      "typeLine": "Scale Doublet",
+      "name": "Agony Guardian",
+      "typeLine": "Lordly Plate",
       "rarity": "Rare",
-      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9Cb2R5U3RyRGV4MUIiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/d9b2da2bce/BodyStrDex1B.png",
-      "itemLevel": 30,
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9Cb2R5U3RyM0MiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/09903268a5/BodyStr3C.png",
+      "itemLevel": 84,
       "explicitMods": [
-        "27% increased Armour and Evasion",
-        "+31 to maximum Life",
-        "+22% to Fire Resistance",
-        "+22% to Lightning Resistance"
+        "+113 to Armour",
+        "+166 to maximum Life",
+        "Regenerate 58.9 Life per second",
+        "+46% to Fire Resistance",
+        "+41% to Cold Resistance"
       ]
     },
     "gloves": {
-      "name": "Storm Fingers",
-      "typeLine": "Wool Gloves",
+      "name": "Rift Mitts",
+      "typeLine": "Soldier Gloves",
       "rarity": "Rare",
-      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvR2xvdmVzSW50MSIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/f279ba86df/GlovesInt1.png",
-      "itemLevel": 19,
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvR2xvdmVzU3RySW50MyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/7adc65bac6/GlovesStrInt3.png",
+      "itemLevel": 70,
       "explicitMods": [
-        "+10 to Dexterity",
-        "Adds 4 to 7 Physical Damage to Attacks",
-        "23% increased Energy Shield",
-        "+28 to maximum Life",
-        "+11% to Fire Resistance",
-        "+16% to Cold Resistance"
+        "34% increased Armour and Energy Shield",
+        "+117 to maximum Life",
+        "Regenerate 23.9 Life per second",
+        "15% increased Life Regeneration rate",
+        "+9% to Fire Resistance"
       ]
     },
     "boots": {
-      "name": "Apocalypse Pace",
-      "typeLine": "Steelscale Boots",
+      "name": "Corpse Trail",
+      "typeLine": "Soldier Boots",
       "rarity": "Rare",
-      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9Cb290c1N0ckRleDEiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MX1d/bae77b3a2c/BootsStrDex1.png",
-      "itemLevel": 39,
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9Cb290c1N0ckludDMiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MX1d/e75ade3184/BootsStrInt3.png",
+      "itemLevel": 71,
       "explicitMods": [
-        "+35 to Armour",
-        "+6 to Evasion Rating",
-        "+18 to maximum Life",
-        "Regenerate 3.8 Life per second",
-        "20% increased Movement Speed"
+        "+66 to Armour",
+        "+24 to maximum Energy Shield",
+        "+104 to maximum Life",
+        "30% increased Movement Speed",
+        "21% increased Stun and Block Recovery"
       ]
     },
     "belt": {
-      "name": "Storm Girdle",
-      "typeLine": "Cloth Belt",
+      "name": "Skull Leash",
+      "typeLine": "Heavy Belt",
       "rarity": "Rare",
-      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvQmVsdDQiLCJ3IjoyLCJoIjoxLCJzY2FsZSI6MX1d/fce1729448/Belt4.png",
-      "itemLevel": 30,
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvQmVsdDUiLCJ3IjoyLCJoIjoxLCJzY2FsZSI6MX1d/a513a7e6b4/Belt5.png",
+      "itemLevel": 85,
       "explicitMods": [
-        "+18 to Strength",
-        "+4 to maximum Energy Shield",
-        "+9% to Fire Resistance",
-        "9% increased Flask Mana Recovery rate"
+        "+46% to Cold Resistance",
+        "+48% to Lightning Resistance",
+        "+25% to Chaos Resistance",
+        "Reflects 1 Physical Damage to Melee Attackers"
       ],
       "implicitMods": [
-        "17% increased Stun and Block Recovery"
+        "+30 to Strength"
       ]
     },
     "ring1": {
-      "name": "",
-      "typeLine": "Ruby Ring",
-      "rarity": "Normal",
-      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvUmluZzciLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/0e04df86a3/Ring7.png",
-      "itemLevel": 15,
+      "name": "Phoenix Whorl",
+      "typeLine": "Two-Stone Ring",
+      "rarity": "Rare",
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVG9wYXpTYXBwaGlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/0c211c12b4/TopazSapphire.png",
+      "itemLevel": 85,
+      "explicitMods": [
+        "+54 to Dexterity",
+        "Adds 9 to 15 Physical Damage to Attacks",
+        "+26 to maximum Energy Shield",
+        "+48% to Lightning Resistance",
+        "+54 to maximum Life"
+      ],
       "implicitMods": [
-        "+25% to Fire Resistance"
+        "+16% to Cold and Lightning Resistances"
       ]
     },
     "ring2": {
-      "name": "",
-      "typeLine": "Ruby Ring",
-      "rarity": "Normal",
-      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvUmluZzciLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/0e04df86a3/Ring7.png",
-      "itemLevel": 15,
+      "name": "Miracle Band",
+      "typeLine": "Two-Stone Ring",
+      "rarity": "Rare",
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvU2FwcGhpcmVSdWJ5IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/7df6d65dfd/SapphireRuby.png",
+      "itemLevel": 84,
+      "explicitMods": [
+        "15% increased Cast Speed",
+        "+12% to all Elemental Resistances",
+        "+38% to Cold Resistance",
+        "42% increased Elemental Damage with Attack Skills",
+        "+46 to maximum Life"
+      ],
       "implicitMods": [
-        "+27% to Fire Resistance"
+        "+15% to Fire and Cold Resistances"
       ]
     },
     "amulet": {
-      "name": "Kraken Noose",
-      "typeLine": "Turquoise Amulet",
+      "name": "Damnation Clasp",
+      "typeLine": "Jade Amulet",
       "rarity": "Rare",
-      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9UdXJxdW9pc2VBbXVsZXQiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/605b4da0e1/TurquoiseAmulet.png",
-      "itemLevel": 35,
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9BbXVsZXQ0IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/ffc5888355/Amulet4.png",
+      "itemLevel": 85,
       "explicitMods": [
-        "9% increased Cold Damage",
-        "Adds 2 to 23 Lightning Damage to Attacks",
-        "14% increased Global Critical Strike Chance",
-        "7% increased Evasion Rating",
-        "+71 to maximum Life",
-        "Gain 13 Life per Enemy Killed"
+        "+44 to Strength",
+        "+121 to maximum Life",
+        "+12% to all Elemental Resistances",
+        "+36% to Cold Resistance"
       ],
       "implicitMods": [
-        "+19 to Dexterity and Intelligence"
+        "+27 to Dexterity"
       ]
     },
     "flasks": [
-      {
-        "name": "",
-        "typeLine": "Colossal Life Flask",
-        "rarity": "Normal",
-        "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrNyIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/a3a05678ea/lifeflask7.png",
-        "itemLevel": 35
-      },
       {
         "name": "",
         "typeLine": "Quicksilver Flask",
@@ -168,10 +176,17 @@
       },
       {
         "name": "",
-        "typeLine": "Colossal Mana Flask",
+        "typeLine": "Hallowed Mana Flask",
         "rarity": "Normal",
-        "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbWFuYWZsYXNrNyIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/da16d2d8c3/manaflask7.png",
-        "itemLevel": 34
+        "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbWFuYWZsYXNrOSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/8ef0a39c9d/manaflask9.png",
+        "itemLevel": 44
+      },
+      {
+        "name": "",
+        "typeLine": "Divine Life Flask",
+        "rarity": "Normal",
+        "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrMTEiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/54ba3c70ae/lifeflask11.png",
+        "itemLevel": 61
       },
       {
         "name": "",
@@ -182,10 +197,14 @@
       },
       {
         "name": "",
-        "typeLine": "Giant Life Flask",
-        "rarity": "Normal",
-        "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrNiIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/13cd1c8a08/lifeflask6.png",
-        "itemLevel": 30
+        "typeLine": "Analyst's Ruby Flask of the Hare",
+        "rarity": "Magic",
+        "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvcnVieSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/0d582b3f83/ruby.png",
+        "itemLevel": 60,
+        "explicitMods": [
+          "22% increased Duration",
+          "8% increased Movement Speed during Effect"
+        ]
       }
     ]
   },

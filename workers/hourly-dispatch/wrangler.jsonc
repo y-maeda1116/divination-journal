@@ -1,0 +1,23 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "poe-hourly-dispatch",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-01",
+  "triggers": {
+    // 毎時 07 分 (UTC)。JST も毎時 07 分。整数時は混みやすいためずらす。
+    "crons": ["7 * * * *"]
+  },
+  "vars": {
+    "GITHUB_REPOSITORY": "y-maeda1116/divination-journal",
+    "WORKFLOW_ID": "fetch-data.yml",
+    // リーグ開始日時 (YYYY-MM-DDTHH:MM:SSZ)。空の間は何も起動しない。
+    // GITHUB_DISPATCH_TOKEN はここに書かず `wrangler secret put` で設定する。
+    "LEAGUE_START_AT": "",
+    "LEAGUE_NAME": "",
+    "WINDOW_HOURS": "72"
+  },
+  // dispatch の失敗 (例外) を Workers Logs で確認できるようにする
+  "observability": {
+    "enabled": true
+  }
+}

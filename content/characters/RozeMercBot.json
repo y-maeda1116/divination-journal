@@ -3,45 +3,47 @@
   "league": "POEJP League Covens (PL88660)",
   "class": "Luminary",
   "ascendancy": "",
-  "level": 68,
+  "level": 81,
   "experience": 0,
-  "fetchedAt": "2026-12-27T23:55:54Z",
-  "lastLogin": "2026-12-27T12:20:10Z",
+  "fetchedAt": "2026-12-29T02:58:46Z",
+  "lastLogin": "2026-12-29T01:10:03Z",
   "items": {
     "weapon": {
-      "name": "Kraken Star",
-      "typeLine": "Quartz Sceptre",
-      "rarity": "Rare",
-      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9TY2VwdGVycy9zY2VwdGVyNCIsInciOjIsImgiOjMsInNjYWxlIjoxfV0/c986bafb78/scepter4.png",
-      "itemLevel": 20,
+      "name": "Augyre",
+      "typeLine": "Void Sceptre",
+      "rarity": "Unique",
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9TY2VwdGVycy9FbGRlclNjZXB0cmUiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/325c7b1591/ElderSceptre.png",
+      "itemLevel": 84,
       "explicitMods": [
-        "Adds 1 to 23 Lightning Damage to Spells",
-        "+14% to Global Critical Strike Multiplier",
-        "+58 to maximum Mana",
-        "22% chance to Shock",
-        "28% increased Fire Damage"
+        "213% increased Physical Damage",
+        "12% increased Attack Speed",
+        "80% increased Critical Strike Chance",
+        "50% of Physical Damage Converted to Lightning Damage",
+        "Every 16 seconds you gain Elemental Overload for 8 seconds",
+        "You have Resolute Technique while you do not have Elemental Overload",
+        "100% increased Physical Damage while you have Resolute Technique"
       ],
       "implicitMods": [
-        "20% increased Elemental Damage"
+        "40% increased Elemental Damage"
       ]
     },
     "offhand": {
-      "name": "Rise of the Phoenix",
-      "typeLine": "Mosaic Kite Shield",
+      "name": "Dawnbreaker",
+      "typeLine": "Colossal Tower Shield",
       "rarity": "Unique",
-      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9TaGllbGRzL1Jpc2VvZnRoZXBob2VuaXgiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/965404630a/Riseofthephoenix.png",
-      "itemLevel": 85,
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9TaGllbGRzL1N1cGVyaGVhdGVkU2hpZWxkIiwidyI6MiwiaCI6NCwic2NhbGUiOjF9XQ/59e3552a9b/SuperheatedShield.png",
+      "itemLevel": 86,
       "explicitMods": [
-        "248% increased Armour and Energy Shield",
-        "Regenerate 111.7 Life per second",
-        "+5% to maximum Fire Resistance",
-        "+23% to Fire Resistance",
-        "+25% to Fire Resistance while on Low Life",
-        "10% increased Movement Speed when on Low Life",
-        "100% chance to Avoid being Ignited while on Low Life"
+        "151% increased Armour",
+        "+24% Chance to Block",
+        "-1% Chance to Block Attack Damage for every 200 Fire Damage taken from Hits Recently",
+        "17% of Cold Damage taken as Fire Damage",
+        "17% of Lightning Damage taken as Fire Damage",
+        "17% of Physical Damage taken as Fire Damage",
+        "Scorch Enemies in Close Range when you Block"
       ],
       "implicitMods": [
-        "+8% to all Elemental Resistances"
+        "+12 to maximum Life"
       ]
     },
     "helmet": {
@@ -59,17 +61,17 @@
       ]
     },
     "bodyArmour": {
-      "name": "Agony Guardian",
-      "typeLine": "Lordly Plate",
+      "name": "Vengeance Shroud",
+      "typeLine": "Grand Ringmail",
       "rarity": "Rare",
-      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9Cb2R5U3RyM0MiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/09903268a5/BodyStr3C.png",
-      "itemLevel": 84,
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9Cb2R5U3RySW50MUMiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/3247afb396/BodyStrInt1C.png",
+      "itemLevel": 85,
       "explicitMods": [
-        "+113 to Armour",
-        "+166 to maximum Life",
-        "Regenerate 58.9 Life per second",
-        "+46% to Fire Resistance",
-        "+41% to Cold Resistance"
+        "32% reduced Attribute Requirements",
+        "+228 to Armour",
+        "100% increased Armour and Energy Shield",
+        "+67 to maximum Energy Shield",
+        "+138 to maximum Life"
       ]
     },
     "gloves": {
@@ -101,19 +103,20 @@
       ]
     },
     "belt": {
-      "name": "Skull Leash",
-      "typeLine": "Heavy Belt",
-      "rarity": "Rare",
-      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvQmVsdDUiLCJ3IjoyLCJoIjoxLCJzY2FsZSI6MX1d/a513a7e6b4/Belt5.png",
+      "name": "Ceinture of Benevolence",
+      "typeLine": "Cloth Belt",
+      "rarity": "Unique",
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvTGlua21hc3RlcnNDb2lsIiwidyI6MiwiaCI6MSwic2NhbGUiOjF9XQ/19af94314e/LinkmastersCoil.png",
       "itemLevel": 85,
       "explicitMods": [
-        "+46% to Cold Resistance",
-        "+48% to Lightning Resistance",
-        "+25% to Chaos Resistance",
-        "Reflects 1 Physical Damage to Melee Attackers"
+        "+30 to Dexterity",
+        "+56 to maximum Mana",
+        "7% reduced Flask Charges used",
+        "Non-Unique Utility Flasks you Use apply to Linked Targets"
       ],
       "implicitMods": [
-        "+30 to Strength"
+        "9% increased maximum Life",
+        "Cannot be Poisoned"
       ]
     },
     "ring1": {
@@ -151,42 +154,40 @@
       ]
     },
     "amulet": {
-      "name": "Damnation Clasp",
-      "typeLine": "Jade Amulet",
-      "rarity": "Rare",
-      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9BbXVsZXQ0IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/ffc5888355/Amulet4.png",
-      "itemLevel": 85,
+      "name": "Ungil's Harmony",
+      "typeLine": "Turquoise Amulet",
+      "rarity": "Unique",
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9VbmdpbHNIYXJtb255IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/dfdaf30e66/UngilsHarmony.png",
+      "itemLevel": 84,
       "explicitMods": [
-        "+44 to Strength",
-        "+121 to maximum Life",
-        "+12% to all Elemental Resistances",
-        "+36% to Cold Resistance"
+        "276% increased Global Critical Strike Chance",
+        "+37 to maximum Life",
+        "+47 to maximum Mana",
+        "40% increased Stun and Block Recovery",
+        "Your Critical Strikes do not deal extra Damage"
       ],
       "implicitMods": [
-        "+27 to Dexterity"
+        "+16 to Dexterity and Intelligence"
       ]
     },
     "flasks": [
-      {
-        "name": "",
-        "typeLine": "Quicksilver Flask",
-        "rarity": "Normal",
-        "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc3ByaW50IiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/aa66be180b/sprint.png",
-        "itemLevel": 4
-      },
-      {
-        "name": "",
-        "typeLine": "Hallowed Mana Flask",
-        "rarity": "Normal",
-        "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbWFuYWZsYXNrOSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/8ef0a39c9d/manaflask9.png",
-        "itemLevel": 44
-      },
       {
         "name": "",
         "typeLine": "Divine Life Flask",
         "rarity": "Normal",
         "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrMTEiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/54ba3c70ae/lifeflask11.png",
         "itemLevel": 61
+      },
+      {
+        "name": "",
+        "typeLine": "Brewer's Amethyst Flask of Bracing",
+        "rarity": "Magic",
+        "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvQW1ldGh5c3QiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/0f93f9050a/Amethyst.png",
+        "itemLevel": 66,
+        "explicitMods": [
+          "24% reduced Charges per use",
+          "58% increased Block and Stun Recovery during Effect"
+        ]
       },
       {
         "name": "",
@@ -197,13 +198,26 @@
       },
       {
         "name": "",
-        "typeLine": "Analyst's Ruby Flask of the Hare",
+        "typeLine": "Measured Silver Flask of the Sable",
         "rarity": "Magic",
-        "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvcnVieSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/0d582b3f83/ruby.png",
-        "itemLevel": 60,
+        "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc2lsdmVyIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/a2143b575d/silver.png",
+        "itemLevel": 65,
         "explicitMods": [
-          "22% increased Duration",
-          "8% increased Movement Speed during Effect"
+          "54% increased Charge Recovery",
+          "25% reduced effect",
+          "58% reduced Effect of Chill on you during Effect",
+          "54% reduced Freeze Duration on you during Effect"
+        ]
+      },
+      {
+        "name": "",
+        "typeLine": "Plentiful Diamond Flask of the Sandpiper",
+        "rarity": "Magic",
+        "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZGlhbW9uZCIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/98bf48b8dd/diamond.png",
+        "itemLevel": 69,
+        "explicitMods": [
+          "+21 to Maximum Charges",
+          "42% reduced Effect of Shock on you during Effect"
         ]
       }
     ]

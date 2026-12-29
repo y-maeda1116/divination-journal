@@ -30,6 +30,8 @@ npm run dev
 content/
 ├── characters/       # キャラクターデータ JSON
 ├── leagues/          # リーグ情報 JSON
+├── history/          # 日次のレベルスナップショット (1 日 1 ファイル)
+├── progress/         # リーグ開始直後の時間単位の進捗 (リーグごとに 1 ファイル)
 └── diary/
     └── YYYY-MM/      # 年月ごとの日記 Markdown
 ```
@@ -123,6 +125,10 @@ GitHub Actions の `schedule` は時刻がずれるため、毎時実行は Clou
 - 前回取得から 50 分未満の毎時実行はスキップします（`guard` ジョブ）
 - 毎日の `schedule` 実行は今までどおり残ります
 
+毎時実行では `--progress` も付けて取得し、対象リーグのキャラのレベルと経験値を `content/progress/<リーグ>.json` に 1 時間に 1 点ずつ追記します。日次の履歴（`content/history/`）は 1 日 1 ファイルを上書きするため、開始直後の時間単位の推移はこちらに残します。キャラ詳細の「Level History」にある **League start (hourly)** のチェックで、この推移のグラフを開閉できます。
+
+> **経験値について**: 現在の主経路（POESESSID）で取得したキャラの `experience` は、2026-12 時点ですべて 0 です。進捗の点も同じ値を記録するため、経験値が取れていない間はグラフにレベルの線だけが出ます。
+
 ### 失敗時の通知
 
 ワークフローが失敗すると、ジョブサマリーに原因の見当づき（POESESSID 拒否・refresh token 期限切れ・Secrets 未設定・レート制限）と実行ログの URL が出力されます。メール通知を受け取るには https://github.com/settings/notifications → **Email** → **Actions** を有効化してください。
@@ -135,6 +141,8 @@ cd scripts/fetch-poe-data
 go run . fetch --account=YourAccountName --poesessid=YourPOESESSID --output-dir=../../content
 # フォールバック経路（OAuth2）
 go run . fetch --client-id=YourClientID --refresh-token=YourRefreshToken --output-dir=../../content
+# リーグのキャラだけ取得して、時間単位の進捗も 1 点追記する
+go run . fetch --account=YourAccountName --poesessid=YourPOESESSID --league=Covens --progress --output-dir=../../content
 ```
 
 ### トラブルシューティング

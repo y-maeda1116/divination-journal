@@ -80,12 +80,17 @@ jobs:
           POE_CLIENT_ID: ${{ secrets.POE_CLIENT_ID }}
           POE_REFRESH_TOKEN: ${{ secrets.POE_REFRESH_TOKEN }}
           POE_LEAGUE: ${{ inputs.league }}
+          HOURLY: ${{ inputs.hourly }}
         # 引数は配列に組み立てる。リーグ ID には空白を含むものがあるため
         # ("HC SSF Allflame" 等)、文字列に展開すると引数が割れる。
         run: |
           args=(fetch --output-dir=../../content)
           if [ -n "$POE_LEAGUE" ]; then
             args+=("--league=$POE_LEAGUE")
+          fi
+          # 毎時実行ではリーグ開始直後の時間単位の進捗も記録する
+          if [ "$HOURLY" = "true" ] && [ -n "$POE_LEAGUE" ]; then
+            args+=(--progress)
           fi
           # 資格情報はすべて環境変数から読まれる(argv に出さない)
           go run . "${args[@]}"

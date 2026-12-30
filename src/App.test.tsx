@@ -14,6 +14,7 @@ vi.mock('./utils/contentLoader', () => ({
   loadDiaryEntries: () => mockDiary,
   loadDiaryByDate: (date: string) => mockDiary.find((e) => e.date === date),
   loadHistory: () => Promise.resolve([]),
+  loadLeagueProgress: () => Promise.resolve([]),
 }))
 
 // LevelChart (recharts) が jsdom に無い ResizeObserver を使うための polyfill

@@ -2,6 +2,7 @@ import type { Character } from '../types/character'
 import type { League } from '../types/league'
 import type { DiaryEntry, DiaryMeta } from '../types/diary'
 import type { HistorySnapshot } from '../types/history'
+import type { LeagueProgress } from '../types/progress'
 
 // 注意: JSON の取り込みに query: '?url' を付けると URL 文字列が返ってしまい
 // 実データが埋め込まれない(全フィールドが undefined になる)。データとして
@@ -19,6 +20,11 @@ const leagueModules = import.meta.glob<League>('/content/leagues/*.json', {
 // 履歴は日々ファイルが増えるため main bundle に含めず、開いたときに
 // 動的 import する(glob を eager にしない = ローダー関数が得られる)。
 const historyModules = import.meta.glob<HistorySnapshot>('/content/history/*.json', {
+  import: 'default',
+})
+
+// リーグ開始直後の時間単位の進捗も、同様に開いたときに動的 import する。
+const progressModules = import.meta.glob<LeagueProgress>('/content/progress/*.json', {
   import: 'default',
 })
 
@@ -66,6 +72,15 @@ export function loadHistory(): Promise<HistorySnapshot[]> {
       .map(([, load]) => load()),
   )
   return historyCache
+}
+
+let progressCache: Promise<LeagueProgress[]> | null = null
+
+// loadLeagueProgress は全リーグの進捗ファイルを読み込む。ファイルが無ければ
+// (まだリーグ開始直後の取得が一度も走っていなければ) 空配列で解決する。
+export function loadLeagueProgress(): Promise<LeagueProgress[]> {
+  progressCache ??= Promise.all(Object.values(progressModules).map((load) => load()))
+  return progressCache
 }
 
 function parseDiaryEntry(path: string, raw: string): DiaryEntry {

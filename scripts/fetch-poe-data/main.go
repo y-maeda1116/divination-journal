@@ -17,13 +17,15 @@ import (
 
 const usage = `Usage:
   fetch-poe-data auth  --client-id=<id> [--port=<port>]
-  fetch-poe-data fetch [--account=<name> --poesessid=<id>] [--client-id=<id> --refresh-token=<token>] [--league=<league>] [--output-dir=<dir>]
+  fetch-poe-data fetch [--account=<name> --poesessid=<id>] [--client-id=<id> --refresh-token=<token>] [--league=<league> [--progress]] [--output-dir=<dir>]
 
 auth:   Run the OAuth2 authorization flow (Authorization Code + PKCE) locally and
         print the refresh token. Set it as the POE_REFRESH_TOKEN GitHub secret.
 fetch:  Fetch character and league data and write JSON files to the output
         directory. The POESESSID method (--account/--poesessid) is tried first;
         if it fails, the OAuth2 method (--client-id/--refresh-token) is used.
+        --progress (requires --league) also records one timestamped point of the
+        league's character levels to progress/<league>.json.
 
 Environment fallbacks: POE_ACCOUNT_NAME, POESESSID, POE_CLIENT_ID, POE_REFRESH_TOKEN.
 The OAuth2 refresh token expires after 7 days at most; re-run auth and update the secret then.`
@@ -73,8 +75,15 @@ func runFetch(args []string) {
 	clientID := flag.String("client-id", os.Getenv("POE_CLIENT_ID"), "OAuth2 client_id (fallback method; env: POE_CLIENT_ID)")
 	refreshToken := flag.String("refresh-token", os.Getenv("POE_REFRESH_TOKEN"), "OAuth2 refresh token (fallback method; env: POE_REFRESH_TOKEN)")
 	league := flag.String("league", "", "League name filter (optional)")
+	progress := flag.Bool("progress", false, "Record a progress point for --league (optional)")
 	outputDir := flag.String("output-dir", "../../content", "Output directory for JSON files")
 	flag.CommandLine.Parse(args)
+
+	if err := validateFetchOptions(*progress, *league); err != nil {
+		fmt.Fprintln(os.Stderr, "Error:", err)
+		fmt.Fprintln(os.Stderr, usage)
+		os.Exit(1)
+	}
 
 	client := newFetcher(*account, *poesessid, *clientID, *refreshToken)
 
@@ -84,6 +93,9 @@ func runFetch(args []string) {
 	if err != nil {
 		log.Fatalf("Failed to fetch characters: %v", err)
 	}
+	// 進捗点の時刻は items の取得 (キャラごとに数秒待つ) でずらさず、
+	// レベルを取得したこの時点にする。
+	charsFetchedAt := models.NowUTC()
 	fmt.Printf("  Found %d characters\n", len(apiChars))
 
 	// Track character names per league
@@ -134,6 +146,17 @@ func runFetch(args []string) {
 	snapshot := buildHistorySnapshot(apiChars, time.Now())
 	if err := output.WriteHistorySnapshot(*outputDir, snapshot); err != nil {
 		log.Fatalf("Failed to write history snapshot: %v", err)
+	}
+
+	// リーグ開始直後の時間単位の進捗 (--progress)。日次の履歴は 1 日 1 ファイルを
+	// 上書きするため、1 日に何回取得しても最後の 1 回分しか残らない。
+	// 進捗は補助データなので、書けなくても取得済みのキャラデータは次のステップで
+	// commit されるように警告で済ませる。
+	if *progress {
+		point := buildProgressPoint(apiChars, *league, charsFetchedAt)
+		if err := output.WriteProgressPoint(*outputDir, *league, *point); err != nil {
+			fmt.Printf("  Warning: could not write progress point for %s: %v\n", *league, err)
+		}
 	}
 
 	// Fetch leagues

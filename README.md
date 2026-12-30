@@ -111,6 +111,17 @@ go run . auth --client-id=YourClientID
 **Actions → "Fetch PoE Data" → Run workflow**
 
 > GitHub Actions の cron は負荷時に遅延します。また、リポジトリが60日間非アクティブだと scheduled workflow が自動停止されるため、その場合は Actions ページから再有効化してください。
+>
+> 実測では、このリポジトリの `schedule` 実行は指定時刻から 15 分〜約 20 時間（中央値 約 3 時間 43 分）遅れて始まっています（2026-09-18〜2026-12-27 の 100 回）。日次の記録には十分ですが、「1 時間ごと」には使えません。
+
+### リーグ開始直後の毎時実行
+
+GitHub Actions の `schedule` は時刻がずれるため、毎時実行は Cloudflare Workers の Cron Triggers から `workflow_dispatch` で起動します。設定と運用手順は [`workers/hourly-dispatch/README.md`](workers/hourly-dispatch/README.md) にあります。
+
+- 毎時 07 分（UTC = JST）に Worker が起動し、`LEAGUE_START_AT` から `WINDOW_HOURS` 時間以内のときだけ "Fetch PoE Data" を `hourly: true` で起動します
+- 毎時実行は `league` input で指定したリーグのキャラだけを取得します
+- 前回取得から 50 分未満の毎時実行はスキップします（`guard` ジョブ）
+- 毎日の `schedule` 実行は今までどおり残ります
 
 ### 失敗時の通知
 

@@ -17,6 +17,7 @@ dist-ssr
 
 # Environment
 .env
+.env.*
 .env.local
 .env.*.local
 !.env.example
@@ -37,6 +38,10 @@ Thumbs.db
 
 # Coverage
 coverage/
+
+# Cloudflare Worker (workers/hourly-dispatch) のローカル用シークレットと状態
+.dev.vars
+.wrangler/
 
 # Go build output
 scripts/fetch-poe-data/fetch-poe-data

@@ -9,3 +9,12 @@ updates:
       github-actions:
         patterns:
           - "*"
+  - package-ecosystem: npm
+    directory: /workers/hourly-dispatch
+    schedule:
+      interval: daily
+    open-pull-requests-limit: 5
+    groups:
+      worker-npm:
+        patterns:
+          - "*"

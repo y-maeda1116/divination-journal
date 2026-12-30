@@ -7,6 +7,12 @@ on:
         description: 'League Name (optional, empty = all leagues)'
         required: false
         default: ''
+      # Cloudflare Worker (workers/hourly-dispatch) からの毎時実行で true になる
+      hourly:
+        description: 'Set to true when triggered by the hourly scheduler'
+        type: boolean
+        required: false
+        default: false
   schedule:
     # JST 05:17 毎日 (UTC 20:17)。:00 を避けて cron 遅延のキュー軽減。
     - cron: '17 20 * * *'
@@ -16,7 +22,40 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # 毎時実行だけに効く二重実行の防止。リポジトリ内の fetchedAt (前回取得時刻) を
+  # 見て、直近の取得から 50 分未満なら fetch をスキップする。手動実行と schedule
+  # (hourly ≠ true) は常に続行する。
+  guard:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      skip: ${{ steps.recent.outputs.skip }}
+    steps:
+      # guard はジョブ開始時点の main を見る。チェックアウトを dispatch 時点の SHA に
+      # 固定すると、前の実行の commit が反映される前に待ち合わせた場合に二重取得になる。
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: main
+          persist-credentials: false
+
+      - name: Skip if fetched recently
+        id: recent
+        env:
+          HOURLY: ${{ inputs.hourly }}
+          MIN_INTERVAL_MINUTES: 50
+        run: |
+          if [ "$HOURLY" != "true" ]; then
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          result=$(bash scripts/hourly-guard.sh content "$MIN_INTERVAL_MINUTES")
+          echo "$result"
+          tail -n 1 <<< "$result" >> "$GITHUB_OUTPUT"
+
   fetch:
+    needs: guard
+    if: needs.guard.outputs.skip != 'true'
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -41,13 +80,15 @@ jobs:
           POE_CLIENT_ID: ${{ secrets.POE_CLIENT_ID }}
           POE_REFRESH_TOKEN: ${{ secrets.POE_REFRESH_TOKEN }}
           POE_LEAGUE: ${{ inputs.league }}
+        # 引数は配列に組み立てる。リーグ ID には空白を含むものがあるため
+        # ("HC SSF Allflame" 等)、文字列に展開すると引数が割れる。
         run: |
-          ARGS="fetch --output-dir=../../content"
+          args=(fetch --output-dir=../../content)
           if [ -n "$POE_LEAGUE" ]; then
-            ARGS="$ARGS --league=$POE_LEAGUE"
+            args+=("--league=$POE_LEAGUE")
           fi
           # 資格情報はすべて環境変数から読まれる(argv に出さない)
-          go run . $ARGS
+          go run . "${args[@]}"
 
       - name: Sync with latest main before committing
         # fetch の実行中(約6分)に main が進むと、チェックアウト時点の古い

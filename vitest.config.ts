@@ -4,7 +4,8 @@ import react from '@vitejs/plugin-react';
 export default defineConfig({
   plugins: [react()],
   test: {
-    include: ['src/**/*.test.ts', 'src/**/*.test.tsx'],
+    // scripts/ には GitHub Actions から呼ぶシェルのテストが入る
+    include: ['src/**/*.test.ts', 'src/**/*.test.tsx', 'scripts/**/*.test.ts'],
     // .tsx のコンポーネントテストは DOM が必要なため jsdom で実行する。
     // 純ロジックの .test.ts も同じ環境で問題ない。
     environment: 'jsdom',

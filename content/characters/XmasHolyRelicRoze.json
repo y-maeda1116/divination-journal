@@ -3,45 +3,62 @@
   "league": "POEJP League Covens (PL88660)",
   "class": "Necromancer",
   "ascendancy": "",
-  "level": 43,
+  "level": 70,
   "experience": 0,
-  "fetchedAt": "2026-12-31T01:05:12Z",
-  "lastLogin": "2026-12-31T00:44:52Z",
+  "fetchedAt": "2027-01-01T01:26:08Z",
+  "lastLogin": "2026-12-31T16:42:49Z",
   "items": {
     "weapon": {
-      "name": "",
-      "typeLine": "Driftwood Wand of Needling",
-      "rarity": "Magic",
-      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9XYW5kcy9XYW5kMSIsInciOjEsImgiOjMsInNjYWxlIjoxfV0/899dabeaf1/Wand1.png",
-      "itemLevel": 4,
+      "name": "Foulborn United in Dream",
+      "typeLine": "Cutlass",
+      "rarity": "Unique",
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3dvcmRzL0V0ZXJuYWxTbGVlcDIiLCJ3IjoxLCJoIjozLCJzY2FsZSI6MSwibXV0YXRlZCI6dHJ1ZX1d/1ef923f173/EternalSleep2.png",
+      "itemLevel": 83,
       "explicitMods": [
-        "14% increased Critical Strike Chance"
+        "Grants Level 25 [Envy::25|Envy]",
+        "Minions have +29% to Chaos Resistance",
+        "Minions have 60% chance to Poison Enemies on Hit",
+        "+24% to Quality of all Minion Skill Gems"
       ],
       "implicitMods": [
-        "9% increased Spell Damage"
+        "40% increased Global Accuracy Rating"
       ]
     },
     "offhand": {
-      "name": "",
-      "typeLine": "Rotted Round Shield",
-      "rarity": "Normal",
-      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9TaGllbGRzL1NoaWVsZFN0ckRleDEiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/a6a71ad77b/ShieldStrDex1.png",
-      "itemLevel": 10,
+      "name": "Rise of the Phoenix",
+      "typeLine": "Mosaic Kite Shield",
+      "rarity": "Unique",
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9TaGllbGRzL1Jpc2VvZnRoZXBob2VuaXgiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/965404630a/Riseofthephoenix.png",
+      "itemLevel": 85,
+      "explicitMods": [
+        "248% increased Armour and Energy Shield",
+        "Regenerate 111.7 Life per second",
+        "+5% to maximum Fire Resistance",
+        "+23% to Fire Resistance",
+        "+25% to Fire Resistance while on Low Life",
+        "10% increased Movement Speed when on Low Life",
+        "100% chance to Avoid being Ignited while on Low Life"
+      ],
       "implicitMods": [
-        "60% increased Block Recovery"
+        "+8% to all Elemental Resistances"
       ]
     },
     "helmet": {
-      "name": "Goldrim",
-      "typeLine": "Leather Cap",
+      "name": "Geofri's Crest",
+      "typeLine": "Vestigial Great Crown",
       "rarity": "Unique",
-      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL0hlbG1ldERleFVuaXF1ZTIiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MX1d/7f4908ef2f/HelmetDexUnique2.png",
-      "itemLevel": 7,
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL0dlb2ZyaXNDcmVzdCIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/4daae52cf5/GeofrisCrest.png",
+      "itemLevel": 84,
       "explicitMods": [
-        "+46 to Evasion Rating",
-        "+10% to [PlayerItemRarity|Item Rarity]",
-        "+34% to all Elemental Resistances",
-        "Reflects 4 Physical Damage to Melee Attackers"
+        "123% increased Armour and Energy Shield",
+        "+20% to Fire Resistance",
+        "+22% to Cold Resistance",
+        "+28% to Lightning Resistance",
+        "+29% to Chaos Resistance",
+        "+1 to maximum number of Summoned Holy Relics"
+      ],
+      "implicitMods": [
+        "Pain Attunement"
       ]
     },
     "bodyArmour": {
@@ -58,123 +75,104 @@
       ]
     },
     "gloves": {
-      "name": "Hrimsorrow",
-      "typeLine": "Goathide Gloves",
-      "rarity": "Unique",
-      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvSHJpbXNvcnJvdyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/bc13b3487c/Hrimsorrow.png",
-      "itemLevel": 71,
+      "name": "Hypnotic Touch",
+      "typeLine": "Wyrmscale Gauntlets",
+      "rarity": "Rare",
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvR2xvdmVzU3RyRGV4MyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/01471b423e/GlovesStrDex3.png",
+      "itemLevel": 66,
       "explicitMods": [
-        "+30 to Strength",
-        "+44 to Evasion Rating",
-        "+25% to Cold Resistance",
-        "100% of Physical Damage Converted to Cold Damage",
-        "Reflects 100 Cold Damage to Melee Attackers"
+        "Adds 8 to 17 Fire Damage to Attacks",
+        "+112 to maximum Life",
+        "+16% to Fire Resistance",
+        "+30% to Lightning Resistance"
       ]
     },
     "boots": {
-      "name": "Wanderlust",
-      "typeLine": "Wool Shoes",
-      "rarity": "Unique",
-      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9XYW5kZXJsdXN0IiwidyI6MiwiaCI6Miwic2NhbGUiOjF9XQ/c83c1c3bdc/Wanderlust.png",
-      "itemLevel": 73,
+      "name": "Brood Goad",
+      "typeLine": "Soldier Boots",
+      "rarity": "Rare",
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9Cb290c1N0ckludDMiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MX1d/e75ade3184/BootsStrInt3.png",
+      "itemLevel": 74,
       "explicitMods": [
-        "+5 to Dexterity",
-        "+12 to maximum Energy Shield",
-        "35% increased Mana Regeneration Rate",
-        "20% increased Movement Speed",
-        "Cannot be Frozen"
+        "+36 to Strength",
+        "+46 to maximum Mana",
+        "+37% to Cold Resistance",
+        "+30% to Lightning Resistance",
+        "30% increased Movement Speed"
       ]
     },
     "belt": {
-      "name": "Perandus Blazon",
-      "typeLine": "Cloth Belt",
-      "rarity": "Unique",
-      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvQnVja2xlZEJlbHRVbmlxdWUyIiwidyI6MiwiaCI6MSwic2NhbGUiOjF9XQ/b67e6fa4a9/BuckledBeltUnique2.png",
-      "itemLevel": 74,
+      "name": "Hypnotic Thread",
+      "typeLine": "Leather Belt",
+      "rarity": "Rare",
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvQmVsdDMiLCJ3IjoyLCJoIjoxLCJzY2FsZSI6MX1d/93af17affd/Belt3.png",
+      "itemLevel": 66,
       "explicitMods": [
-        "+25 to all Attributes",
-        "+19% to [PlayerItemRarity|Item Rarity]",
-        "+20% to Fire Resistance",
-        "20% increased Flask Effect Duration",
-        "-2 Physical Damage taken from Attack Hits"
+        "+89 to maximum Life",
+        "+31% to Fire Resistance",
+        "+13% to Lightning Resistance",
+        "17% increased Flask Effect Duration"
       ],
       "implicitMods": [
-        "21% increased Stun and Block Recovery"
+        "+26 to maximum Life"
       ]
     },
     "ring1": {
-      "name": "",
-      "typeLine": "Coral Ring",
-      "rarity": "Normal",
-      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvUmluZzIiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/6e12710920/Ring2.png",
-      "itemLevel": 5,
+      "name": "Corruption Coil",
+      "typeLine": "Sapphire Ring",
+      "rarity": "Rare",
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvUmluZzYiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/74a5d719fd/Ring6.png",
+      "itemLevel": 71,
+      "explicitMods": [
+        "Adds 11 to 16 Cold Damage to Attacks",
+        "+4 to Evasion Rating",
+        "+57 to maximum Life",
+        "Regenerate 5.3 Mana per second",
+        "+13% to Fire Resistance"
+      ],
       "implicitMods": [
-        "+30 to maximum Life"
+        "+27% to Cold Resistance"
       ]
     },
     "ring2": {
-      "name": "Doedre's Damning",
-      "typeLine": "Paua Ring",
-      "rarity": "Unique",
-      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvUmluZzNVbmlxdWUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/d06b386d73/Ring3Unique.png",
-      "itemLevel": 8,
+      "name": "Phoenix Loop",
+      "typeLine": "Two-Stone Ring",
+      "rarity": "Rare",
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvU2FwcGhpcmVSdWJ5IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/7df6d65dfd/SapphireRuby.png",
+      "itemLevel": 66,
       "explicitMods": [
-        "+13 to Intelligence",
-        "+5% to all Elemental Resistances",
-        "Gain 15 Mana per Enemy Killed",
-        "You can apply an additional Curse"
+        "15% increased Cold Damage",
+        "+96 to maximum Life",
+        "+39% to Lightning Resistance",
+        "Gain 24 Life per Enemy Killed"
       ],
       "implicitMods": [
-        "+28 to maximum Mana"
+        "+15% to Fire and Cold Resistances"
       ]
     },
     "amulet": {
-      "name": "Karui Ward",
-      "typeLine": "Jade Amulet",
-      "rarity": "Unique",
-      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9BbXVsZXQ0VW5pcXVlIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/069e4f76ea/Amulet4Unique.png",
-      "itemLevel": 30,
+      "name": "Blight Locket",
+      "typeLine": "Citrine Amulet",
+      "rarity": "Rare",
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9DaXRyaW5lQW11bGV0IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/95804f838b/CitrineAmulet.png",
+      "itemLevel": 48,
       "explicitMods": [
-        "+28 to Strength",
-        "+100 to Accuracy Rating",
-        "30% increased Projectile Speed",
-        "10% increased Movement Speed",
-        "30% increased Projectile Damage"
+        "+16 to all Attributes",
+        "+39 to maximum Mana",
+        "+14% to all Elemental Resistances",
+        "+18% to Cold Resistance"
       ],
       "implicitMods": [
-        "+22 to Dexterity"
+        "+19 to Strength and Dexterity"
       ]
     },
     "flasks": [
-      {
-        "name": "",
-        "typeLine": "Startled Colossal Life Flask of Warding",
-        "rarity": "Magic",
-        "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrNyIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/a3a05678ea/lifeflask7.png",
-        "itemLevel": 34,
-        "explicitMods": [
-          "27% reduced Amount Recovered",
-          "Instant Recovery when on Low Life",
-          "Removes Curses on use"
-        ]
-      },
       {
         "name": "",
         "typeLine": "Quicksilver Flask",
         "rarity": "Normal",
         "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc3ByaW50IiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/aa66be180b/sprint.png",
         "itemLevel": 4
-      },
-      {
-        "name": "",
-        "typeLine": "Thickened Sacred Life Flask of Alleviation",
-        "rarity": "Magic",
-        "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrOCIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/1c24a51fc4/lifeflask8.png",
-        "itemLevel": 36,
-        "explicitMods": [
-          "51% increased Recovery rate",
-          "Grants Immunity to Bleeding for 10 seconds if used while Bleeding\nGrants Immunity to Corrupted Blood for 10 seconds if used while affected by Corrupted Blood"
-        ]
       },
       {
         "name": "",
@@ -185,10 +183,24 @@
       },
       {
         "name": "",
-        "typeLine": "Colossal Mana Flask",
+        "typeLine": "Divine Life Flask",
         "rarity": "Normal",
-        "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbWFuYWZsYXNrNyIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/da16d2d8c3/manaflask7.png",
-        "itemLevel": 34
+        "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrMTEiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/54ba3c70ae/lifeflask11.png",
+        "itemLevel": 71
+      },
+      {
+        "name": "",
+        "typeLine": "Divine Life Flask",
+        "rarity": "Normal",
+        "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrMTEiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/54ba3c70ae/lifeflask11.png",
+        "itemLevel": 66
+      },
+      {
+        "name": "",
+        "typeLine": "Divine Mana Flask",
+        "rarity": "Normal",
+        "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbWFuYWZsYXNrMTEiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/9313e55ff4/manaflask11.png",
+        "itemLevel": 62
       }
     ]
   },

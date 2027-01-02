@@ -15,12 +15,12 @@ afterEach(() => {
   }
 })
 
-function contentWith(characters: Record<string, unknown>[]): string {
+function contentWithHistory(snapshots: Record<string, unknown>[]): string {
   const dir = mkdtempSync(join(tmpdir(), 'hourly-guard-'))
   dirs.push(dir)
-  mkdirSync(join(dir, 'characters'))
-  characters.forEach((character, i) => {
-    writeFileSync(join(dir, 'characters', `char-${i}.json`), JSON.stringify(character))
+  mkdirSync(join(dir, 'history'))
+  snapshots.forEach((snapshot, i) => {
+    writeFileSync(join(dir, 'history', `2026-11-${String(i + 1).padStart(2, '0')}.json`), JSON.stringify(snapshot))
   })
   return dir
 }
@@ -37,7 +37,7 @@ function minutesAgo(minutes: number): string {
 
 describe('hourly-guard.sh', () => {
   it('直近の取得が 50 分未満なら skip=true', () => {
-    const dir = contentWith([{ fetchedAt: minutesAgo(10) }, { fetchedAt: minutesAgo(600) }])
+    const dir = contentWithHistory([{ fetchedAt: minutesAgo(10) }, { fetchedAt: minutesAgo(600) }])
 
     const [summary, skip] = run(dir)
 
@@ -46,18 +46,18 @@ describe('hourly-guard.sh', () => {
   })
 
   it('直近の取得から 50 分以上なら skip=false', () => {
-    expect(run(contentWith([{ fetchedAt: minutesAgo(50) }]))[1]).toBe('skip=false')
-    expect(run(contentWith([{ fetchedAt: minutesAgo(600) }]))[1]).toBe('skip=false')
+    expect(run(contentWithHistory([{ fetchedAt: minutesAgo(50) }]))[1]).toBe('skip=false')
+    expect(run(contentWithHistory([{ fetchedAt: minutesAgo(600) }]))[1]).toBe('skip=false')
   })
 
   it('fetchedAt を持たないファイルは無視し、持つファイルの最新値を使う', () => {
-    const dir = contentWith([{ name: 'old' }, { fetchedAt: minutesAgo(600) }])
+    const dir = contentWithHistory([{ name: 'old' }, { fetchedAt: minutesAgo(600) }])
 
     expect(run(dir)[1]).toBe('skip=false')
   })
 
   it('fetchedAt が無い・形式が違う値ばかりなら続行する (fail-open)', () => {
-    const dir = contentWith([
+    const dir = contentWithHistory([
       { name: 'no-field' },
       { fetchedAt: '' },
       { fetchedAt: 'yesterday' },
@@ -70,8 +70,30 @@ describe('hourly-guard.sh', () => {
     expect(summary).toMatch(/^Last fetch: none \(\d+ minutes ago\)$/)
   })
 
+  it('キャラクターのファイルが更新されていなくても、履歴が新しければスキップする', () => {
+    // --league で絞った実行で該当キャラがいなかった場合 (2027-01-02 の結合テストで実際に起きた)
+    const dir = contentWithHistory([{ fetchedAt: minutesAgo(10) }])
+    mkdirSync(join(dir, 'characters'))
+    writeFileSync(join(dir, 'characters', 'old.json'), JSON.stringify({ fetchedAt: minutesAgo(600) }))
+
+    expect(run(dir)[1]).toBe('skip=true')
+  })
+
+  it('履歴が 1 つも無ければ続行する', () => {
+    const dir = contentWithHistory([])
+
+    expect(run(dir)).toEqual(['Last fetch: none (0 minutes ago)', 'skip=false'])
+  })
+
+  it('history ディレクトリが無くても続行する', () => {
+    const dir = mkdtempSync(join(tmpdir(), 'hourly-guard-'))
+    dirs.push(dir)
+
+    expect(run(dir)[1]).toBe('skip=false')
+  })
+
   it('閾値は引数で変えられる', () => {
-    const dir = contentWith([{ fetchedAt: minutesAgo(40) }])
+    const dir = contentWithHistory([{ fetchedAt: minutesAgo(40) }])
 
     expect(run(dir, 60)[1]).toBe('skip=true')
     expect(run(dir, 30)[1]).toBe('skip=false')

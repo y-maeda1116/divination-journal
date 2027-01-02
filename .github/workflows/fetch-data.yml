@@ -22,9 +22,9 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  # 毎時実行だけに効く二重実行の防止。リポジトリ内の fetchedAt (前回取得時刻) を
-  # 見て、直近の取得から 50 分未満なら fetch をスキップする。手動実行と schedule
-  # (hourly ≠ true) は常に続行する。
+  # 毎時実行だけに効く二重実行の防止。日次の履歴 (content/history) の fetchedAt
+  # (前回取得時刻) を見て、直近の取得から 50 分未満なら fetch をスキップする。
+  # 手動実行と schedule (hourly ≠ true) は常に続行する。
   guard:
     runs-on: ubuntu-latest
     permissions:
